@@ -1,0 +1,16 @@
+{
+  "tests": [
+    {
+      "name": "Весь контент сайта",
+      "method": "GET",
+      "path": "/",
+      "expectedStatus": 200
+    },
+    {
+      "name": "Только каталог инструментов",
+      "method": "GET",
+      "path": "/?section=tools",
+      "expectedStatus": 200
+    }
+  ]
+}

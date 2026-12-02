@@ -1,0 +1,7 @@
+{
+  "auth": "https://functions.poehali.dev/3e647756-3f84-4f8c-9c84-67f57f40acaa",
+  "content": "https://functions.poehali.dev/b3714a1c-11f1-4095-b7b2-0d4710079093",
+  "booking": "https://functions.poehali.dev/15aa3185-b914-478e-8f75-86741422d166",
+  "admin": "https://functions.poehali.dev/fcad42bc-336b-47aa-994e-68db74b65043",
+  "feedback": "https://functions.poehali.dev/7765683a-d68b-4699-8105-c593fd2d669f"
+}

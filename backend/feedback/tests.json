@@ -1,0 +1,24 @@
+{
+  "tests": [
+    {
+      "name": "Пустая заявка отклоняется",
+      "method": "POST",
+      "path": "/",
+      "body": {"name": "", "phone": "", "message": ""},
+      "expectedStatus": 400
+    },
+    {
+      "name": "Заявка принята",
+      "method": "POST",
+      "path": "/",
+      "body": {"name": "Тест Тестов", "phone": "+7 900 111-22-33", "email": "t@t.ru", "subject": "rent", "contact_way": "call", "message": "Нужен перфоратор на выходные, квартира 60 метров"},
+      "expectedStatus": 200
+    },
+    {
+      "name": "Список обращений без токена",
+      "method": "GET",
+      "path": "/",
+      "expectedStatus": 401
+    }
+  ]
+}

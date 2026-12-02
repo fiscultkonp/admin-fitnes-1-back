@@ -1,0 +1,24 @@
+{
+  "tests": [
+    {
+      "name": "Занятые даты по инструменту",
+      "method": "GET",
+      "path": "/?action=busy&tool_id=1",
+      "expectedStatus": 200
+    },
+    {
+      "name": "Бронь без имени отклоняется",
+      "method": "POST",
+      "path": "/",
+      "body": {"customer_name": "", "phone": "", "date_from": "2026-10-01", "date_to": "2026-10-03"},
+      "expectedStatus": 400
+    },
+    {
+      "name": "Создание брони на несколько дней",
+      "method": "POST",
+      "path": "/",
+      "body": {"tool_id": 9, "customer_name": "Тест Тестов", "phone": "+7 900 111-22-33", "date_from": "2026-11-02", "date_to": "2026-11-05", "extras": ["delivery"]},
+      "expectedStatus": 200
+    }
+  ]
+}
